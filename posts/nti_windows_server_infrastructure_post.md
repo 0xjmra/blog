@@ -2,7 +2,7 @@
 title: Architecting a Fault-Tolerant Windows Server 2025 Enterprise Infrastructure
 date: Dec 10, 2026
 category: Systems
-summary: Engineering a multi-tier Windows Server 2025 environment on Hyper-V with redundant AD DS, FSMO migration, DHCP Failover, RAID-5 iSCSI storage, IIS NLB clustering, FGPP, and GPO/FSRM governance.
+description: Engineering a multi-tier Windows Server 2025 environment on Hyper-V with redundant AD DS, FSMO migration, DHCP Failover, RAID-5 iSCSI storage, IIS NLB clustering, FGPP, and GPO/FSRM governance.
 ---
 Building an enterprise-grade on-premises environment requires eliminating single points of failure while enforcing strict identity, storage, and endpoint governance. I architected and deployed a multi-tier **Windows Server 2025** infrastructure (`nti.local`) from the ground up on **Microsoft Hyper-V**, integrating redundant directory services, load-balanced networking, fault-tolerant iSCSI block storage, and granular Group Policy enforcement.
 
